@@ -1,1 +1,1 @@
-Welcome to the GraphSpace wiki!
+Machine-readable Graph Legend Interface
